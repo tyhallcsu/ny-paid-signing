@@ -27,3 +27,4 @@ is left to do.
 2. Review #4 (redis 8) against the worker's Redis usage before merging, or
    close it.
 3. `.env.example` lists the settings; real values stay out of the repo.
+- 2026-12-26: added `scripts/ci_local.sh` (local gate: runs `tests/` with pytest in a throwaway venv); no CI exists. Run: `bash scripts/ci_local.sh`.

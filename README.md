@@ -176,6 +176,8 @@ This path is wrapped in `add_device_to_apple(team, udid, name)` with defensive c
 
 ## Testing Checklist
 
+Run all checks: `bash scripts/ci_local.sh`
+
 - ✅ `GET /register` on iOS returns a `.mobileconfig`  
 - ✅ After installing, check: `sqlite3 devices.db "SELECT * FROM devices;"`  
 - ✅ Worker logs show (MOCK) or Apple device addition  
