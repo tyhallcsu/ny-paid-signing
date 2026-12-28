@@ -1,8 +1,22 @@
+![iOS registration queue — Staging   /   Worker tests](guide.svg)
+
 # ny-paid-signing
 
 Capture iOS UDIDs via a `.mobileconfig`, tie them to Discord buyers, and queue device registration on your Apple Developer account via **PyDunk**. Ships with a Flask web app, a background worker, and a Discord bot—plus systemd + nginx configs for production.
 
 ---
+
+## Run the offline worker tests
+
+Start with the [worker tests](tests/test_worker.py) before configuring Discord or connecting a signing account. Run from the root of a clean checkout.
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+The suite uses a temporary database and mocks external dependencies. Passing it covers the [worker](worker/worker.py) in isolation. OAuth, device enrollment and live registration still need separate staging checks.
+
+Use invented buyer and device identifiers in reports. Keep provisioning profiles, UDIDs, signing credentials and database copies private.
 
 ## Features
 
