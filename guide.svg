@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 212" role="img" aria-labelledby="t">
+<title id="t">iOS registration queue • Staging   /   Worker tests</title>
+<defs><linearGradient id="g"><stop stop-color="#10172b"/><stop offset="1" stop-color="#1b2940"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#79e0ee" opacity=".3"/></pattern></defs>
+<rect width="1080" height="212" rx="20" fill="url(#g)"/><path fill="url(#grid)" d="M660 0h400v212H660z"/>
+<g font-family="Arial, sans-serif"><text x="46" y="55" fill="#79e0ee" font-size="17" font-weight="700" letter-spacing="3">STAGING   /   WORKER TESTS</text>
+<text x="43" y="131" fill="#f6f9ff" font-weight="700" font-size="48">iOS registration queue</text>
+<path d="M47 167h84m10 0h12" stroke="#79e0ee" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(800 35)" fill="#152239" stroke="#79e0ee" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="9" y="3" width="78" height="136" rx="14"/><path d="M39 123h18M32 19h31M110 36h68m-68 32h52m-52 32h35"/><path d="m150 117 11 11 32-33"/></g></svg>
